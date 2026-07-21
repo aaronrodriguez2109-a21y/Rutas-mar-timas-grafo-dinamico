@@ -46,9 +46,7 @@ Sigue estas instrucciones para abrir y ejecutar el proyecto entregado:
 ### Paso 4: Compilación y Ejecución
 1. En el panel izquierdo de NetBeans, haz clic derecho sobre el proyecto y selecciona *Clean and Build* (o presiona Shift + F11) para compilar todas las clases .java.
 2. Presiona la tecla *F6* o haz clic en el botón de reproducción verde (*Run Project* ▶️).
-3. Si el IDE solicita seleccionar la clase de entrada (Main Class), selecciona:
-   ```text
-   vista.Main
+3. Si el IDE solicita seleccionar la clase de entrada (Main Class), selecciona vista.Main y haz clic en *Select Main Class* para iniciar la aplicación.
 
    ## 📂 Estructura del Proyecto
 
